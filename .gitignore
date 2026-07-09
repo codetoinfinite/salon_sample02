@@ -17,13 +17,6 @@ desktop.ini
 *.sublime-workspace
 *.sublime-project
 
-# AI tooling / local agent state
-.claude/
-.claude-state.md
-.cursor/
-.aider*
-.env.local
-
 # Dependencies
 node_modules/
 bower_components/
