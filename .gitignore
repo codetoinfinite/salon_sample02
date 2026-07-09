@@ -1,0 +1,63 @@
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-workspace
+*.sublime-project
+
+# AI tooling / local agent state
+.claude/
+.claude-state.md
+.cursor/
+.aider*
+.env.local
+
+# Dependencies
+node_modules/
+bower_components/
+vendor/
+
+# Build output
+dist/
+build/
+.cache/
+.parcel-cache/
+.temp/
+.tmp/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.rar
+
+# Local server
+.php-cs-fixer.cache
+error_log
